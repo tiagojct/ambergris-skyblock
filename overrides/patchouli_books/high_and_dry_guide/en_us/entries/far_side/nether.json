@@ -1,0 +1,18 @@
+{
+  "name": "Witch Water and the Nether",
+  "category": "patchouli:far_side",
+  "icon": "minecraft:netherrack",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Mycelium first",
+      "text": "Sifting dirt can give mycelium spores. Use them on dirt to make mycelium. Put water in a barrel on top of mycelium and wait: the water turns to witch water, and more mycelium around the barrel speeds it up. Mushrooms are a side effect.\n\nWitch water mixes with lava in a barrel to make netherrack. It also turns sand into soul sand. Sift soul sand for quartz, glowstone dust, ghast tears, nether wart and bones."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Obsidian, lava and the portal",
+      "text": "Lava in the barrel, then water, makes obsidian. Water in the barrel, then lava, makes stone. One thousand millibuckets of lava makes one block.\n\nLava comes from a crucible over a heat source fed with cobblestone or stone. Four cobblestone give one bucket. With a bucket of lava and some water you have obsidian, a flint and steel, and a Nether portal.\n\nThe Nether is void too, so bring what you need and treat it as a quiet place to visit."
+    }
+  ]
+}

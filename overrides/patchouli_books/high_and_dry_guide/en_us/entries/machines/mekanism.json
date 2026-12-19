@@ -1,0 +1,18 @@
+{
+  "name": "Mekanism Up Here",
+  "category": "patchouli:machines",
+  "icon": "mekanism:ingot_steel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Osmium, uranium and fluorite",
+      "text": "Most Mekanism recipes work as usual. The three things that normally come out of the ground are the ones to know:\n\nOsmium and uranium chunks come from sifting gravel with flint or iron meshes. High and Dry boosts osmium and adds uranium to gravel so you do not need netherite gear to start. Four chunks in a two by two grid make an ore block; smelt or blast it into an ingot. Crushed deepslate also yields both chunks.\n\nFluorite gems normally come from fluorite ore. Here, sift dust with a flint or iron mesh: 12 percent with flint, 18 percent with iron."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Steel and the first spark",
+      "text": "Steel follows the usual path: enrich iron, infuse it with carbon from coal or charcoal in a Metallurgic Infuser, then smelt or blast the dust. Coal comes from gravel; charcoal from your tree.\n\nFor power, a Mekanism Heat Generator or a Powah Furnator starter burns coal or charcoal. Once a few machines are running, build a Metallurgic Infuser, an Enrichment Chamber and an Electrolytic Separator, and the usual Mekanism chain takes over.\n\nSalt has no ore here either. Evaporate water in a Thermal Evaporation Plant to make brine, then crystallize salt from it. Sulfur comes from gunpowder injected with hydrogen chloride, so keep a little gunpowder aside."
+    }
+  ]
+}

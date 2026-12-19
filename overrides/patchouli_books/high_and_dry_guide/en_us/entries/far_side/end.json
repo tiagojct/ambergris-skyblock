@@ -1,0 +1,18 @@
+{
+  "name": "End Cake and Ender Pearls",
+  "category": "patchouli:far_side",
+  "icon": "exdeorum:end_cake",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "End stone from lava",
+      "text": "Put glowstone dust into a barrel with a bucket of lava and it sets into one end stone. Glowstone dust comes from sifting dust; sifting soul sand can also give it.\n\nHammer end stone into crushed end stone and sift it. Ender pearls drop with every mesh, from 7 percent with string to 17 percent with netherite. Crushed end stone also gives chorus fruit, chorus flowers and the occasional ender eye."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The cake",
+      "text": "The End Cake takes three ender eyes, one egg, one sugar and three crushed end stone: three ender eyes on the top row, sugar, egg, sugar in the middle, and crushed end stone along the bottom. Place it and right-click it to open the way to the End.\n\nEggs need chickens. Make grass with grass seeds from dirt and light it up; passive animals can wander onto a floating lawn. Sugar comes from sugar cane, which also sits in dirt for your sieve. The End is void too, so bring a way home."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "exmachinis:compacting",
+  "input": {
+    "count": 4,
+    "ingredient": {
+      "item": "exdeorum:uranium_ore_chunk"
+    }
+  },
+  "output": {
+    "count": 1,
+    "id": "mekanism:uranium_ore"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Paper, Leather and This Book",
+  "category": "patchouli:start",
+  "icon": "minecraft:paper",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "This book",
+      "text": "Paper comes from sugar cane, and sugar cane turns up in dirt with a string or flint mesh. A sheet of paper and a stick make this book. If you lose it, craft another one; the shelf is bottomless.\n\nThe book also sits in the Tools and Utilities creative tab, in case you want to peek at it while building."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Leather without cows",
+      "text": "Cows are scarce up here, so High and Dry lets you press four string into one leather in the crafting grid. It is not how cows do it, but cows are not here to complain.\n\nLeather covers books, bookshelves, item frames and the first Sophisticated Backpack. Chickens can still wander onto a lit patch of grass if you make one, and they bring eggs for the End Cake."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "high_and_dry:guide_book",
+      "text": "Paper and a stick. Cheaper than a real book and less flammable than it sounds."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "high_and_dry:leather_from_string",
+      "text": "Four string, pressed into one leather."
+    }
+  ]
+}

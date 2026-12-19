@@ -1,0 +1,28 @@
+{
+  "name": "What High and Dry Changes",
+  "category": "patchouli:far_side",
+  "icon": "minecraft:crafting_table",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "The tweaks",
+      "text": "The pack is Ambergris without the two compasses, plus Ex Deorum, Ex Machinis, Patchouli and Global Packs. The void world preset is the default: make a new world and you start up the tree. The torch and watering can arrive on your first join.\n\nHigh and Dry adds these recipes: this book (paper and stick), leather (four string), blaze rods (two blaze powder), sky stone blocks (four stone around one sky dust), and the four AE2 inscriber presses (one iron block plus certus quartz crystal, gold ingot, redstone or diamond).\n\nIt also boosts sifting: gravel gives osmium chunks with flint and iron meshes, and uranium chunks with flint and iron; dust gives fluorite gems with flint (12 percent) and iron (18 percent); sand gives extra charged certus quartz with flint and iron, and extra certus quartz crystals with iron; dust gives extra sky dust with iron. Compressed sieves get the same additions."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Small print",
+      "text": "VeinMiner keeps its Ores and Logs groups and drops the Stone group, so holding Left Alt (Left Option on a Mac) on a stone platform will not take the floor with it. Ores and logs still chain up to 64 blocks.\n\nThe overworld is empty of structures, so AE2 meteorites do not generate and there are no villages to raid. The Nether and the End are void as well. The usual Ex Deorum recipes carry the resource chains: pebbles to cobblestone, hammer to gravel, sand and dust, barrel mixing for clay, obsidian, stone, witch water and end stone.\n\nNo questbook. This is the questbook, if you like reading. The first chapter is enough to get to machines; the rest is yours."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "high_and_dry:sky_stone_block",
+      "text": "Four stone around one sky dust."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "high_and_dry:blaze_rod_from_powder",
+      "text": "Two blaze powder, back into a rod."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Applied Energistics 2 Up Here",
+  "category": "patchouli:machines",
+  "icon": "ae2:controller",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Quartz from sand",
+      "text": "There is no budding certus quartz up here: certus crystals and charged certus quartz come from sifting sand. High and Dry boosts charged certus with flint and iron meshes, and adds an extra 10 percent for plain certus crystals to the iron mesh.\n\nDust sifting gives certus quartz dust and sky dust; the iron mesh gets an extra 10 percent for sky dust. Smelt certus quartz dust into silicon, and drop charged certus quartz, redstone and nether quartz into water to make fluix crystals."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sky stone and presses",
+      "text": "There are no meteorites in a void overworld, so AE2's usual source of sky stone and inscriber presses is closed. High and Dry replaces both:\n\nSky stone block: four stone around one sky dust in a crafting grid gives one sky stone block. Smelt it for smooth sky stone, which the ME Controller needs.\n\nPresses: one iron block and one more item in a crafting grid. Certus quartz crystal gives the silicon press, a gold ingot gives the logic press, redstone gives the calculation press and a diamond gives the engineering press."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Starting the network",
+      "text": "The inscriber takes iron, copper and a piston; the charger takes iron and copper. A controller is four smooth sky stone blocks, four fluix crystals and an engineering processor. A drive is iron, engineering processors and fluix glass cables.\n\nEnder pearls are needed for later AE2 parts. They come from sifting crushed end stone; the End entry tells you where the end stone is. Craft the AE2 guide with a charger and a book; leather is in the first chapter."
+    }
+  ]
+}

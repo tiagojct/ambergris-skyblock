@@ -1,0 +1,18 @@
+{
+  "name": "Powah Without Uraninite Ore",
+  "category": "patchouli:machines",
+  "icon": "powah:uraninite",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Uraninite from uranium",
+      "text": "Powah's uraninite normally comes from its own ore. Here, build an Energizing Orb, put uranium ingots in it (Mekanism's uranium counts), and energize each ingot with 30,000 FE for one uraninite.\n\nBlazing crystals take four blaze powder, or one blaze rod, and 120,000 FE. Powder comes from sifting dust or crushed netherrack; two blaze powder also make a blaze rod in a crafting grid. Niotic crystals take a diamond, spirited crystals take an emerald, and nitro crystals take a nether star with redstone blocks and a blazing crystal block."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The first generator",
+      "text": "A Furnator Starter burns furnace fuel to make FE, and a Magmator Starter burns lava. Both are built around a Dielectric Casing and a basic capacitor; the paste comes from coal or charcoal, clay and a lava bucket, or from coal, clay and blaze powder.\n\nLava comes from a crucible fed cobblestone. Clay comes from dust and water in a barrel. Once the Energizing Orb has power and rods, uraninite opens the reactor path in the usual Powah way."
+    }
+  ]
+}

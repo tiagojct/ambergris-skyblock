@@ -1,0 +1,23 @@
+{
+  "name": "Meshes and What They Find",
+  "category": "patchouli:sieving",
+  "icon": "exdeorum:iron_mesh",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "From string to netherite",
+      "text": "String mesh: nine string. Flint mesh: four flint and five string. Iron, golden and diamond meshes use four of the metal or gem and five string. Netherite is a smithing upgrade of a diamond mesh.\n\nString comes from silkworms. Crook leaves until one drops (a 1 in 100 chance), use it on leaves and let the infestation spread. Fully infested leaves give string to a crook, and no saplings."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The soft blocks",
+      "text": "Dirt gives stone pebbles, flint, seeds, grass seeds, mycelium spores, and deepslate pebbles with an iron mesh or better. Gravel gives coal, ore chunks, flint, amethyst, lapis, diamonds and emeralds; in High and Dry osmium chunks are more common, and uranium chunks join them on flint and iron meshes. Sand gives certus quartz, charged certus, iron and gold nuggets, cactus, kelp and sea pickles. Dust gives redstone, glowstone dust, blaze powder, gunpowder, bone meal, certus quartz dust, sky dust and, here, fluorite."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The crushed blocks",
+      "text": "Hammer deepslate or cobbled deepslate into crushed deepslate: osmium and uranium chunks, diamonds, emeralds, lapis, iron, gold and copper chunks.\n\nHammer netherrack into crushed netherrack: quartz, blaze powder, gold nuggets, gunpowder, basalt and blackstone pebbles, and nylium spores.\n\nHammer end stone into crushed end stone: ender pearls, chorus fruit, chorus flowers and ender eyes.\n\nHammer blackstone into crushed blackstone for ancient debris, pebbles and gold. Sift soul sand for quartz, glowstone dust, ghast tears, nether wart and bones."
+    }
+  ]
+}

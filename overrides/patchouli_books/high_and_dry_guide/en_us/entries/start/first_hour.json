@@ -1,0 +1,28 @@
+{
+  "name": "Your First Hour",
+  "category": "patchouli:start",
+  "icon": "minecraft:oak_sapling",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "A tree and one block of dirt",
+      "text": "The world preset is the Ex Deorum Void World. You spawn on the canopy of an oak tree that grows on a single block of dirt, and the game hands you a torch and a full wooden watering can the first time you join.\n\nLook around once. That is the whole island. Now punch the tree."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Wood before stone",
+      "text": "Turn the logs into planks and sticks. Four sticks make a crook, and two planks and two sticks make a wooden hammer. Use the crook on the tree's leaves for saplings, and occasionally string or a silkworm. Plant a sapling and water it with the watering can; it grows faster.\n\nCraft an oak barrel and an oak crucible while the wood lasts."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Water, dirt and pebbles",
+      "text": "Set the crucible on top of a torch or another heat source and drop leaves or saplings into it. It slowly fills with water.\n\nA barrel takes leaves, saplings and seeds as compost; when it fills, it settles into dirt. Craft a sieve and a string mesh once your silkworms pay out, then sift dirt for stone pebbles, flint, seeds and spores.\n\nFour stone pebbles make cobblestone."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Cobble comes first",
+      "text": "A wooden hammer turns cobblestone into gravel, gravel into sand, and sand into dust. Keep the hammer; you will wear out several.\n\nFor lava, stand a crucible on a heat source and feed it cobblestone or stone. One bucket of lava costs four cobblestone and some patience."
+    }
+  ]
+}

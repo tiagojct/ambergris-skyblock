@@ -1,0 +1,13 @@
+{
+  "name": "From Manual to Machines",
+  "category": "patchouli:sieving",
+  "icon": "exmachinis:flux_sieve",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Machines that sift",
+      "text": "Ex Deorum adds the Mechanical Sieve and Mechanical Hammer. Give them a mesh or a hammer, feed them blocks and FE, and they do the clicking for you.\n\nEx Machinis adds the Flux Sieve, Flux Hammer and Flux Compactor. Upgrades make them work on more items at once, and meshes can be enchanted with Fortune before they go in. A Flux Compactor turns four chunks into an ore block; High and Dry adds that recipe for osmium and uranium chunks as well.\n\nPower comes from Mekanism Generators or Powah. Start with a heat generator or a Furnator starter and build up from there."
+    }
+  ]
+}
