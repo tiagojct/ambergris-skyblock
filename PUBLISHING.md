@@ -1,6 +1,6 @@
 # Publishing Ambergris: High and Dry on Modrinth
 
-Status: release candidate ready. Public repository and release are live; uploading to Modrinth and filling its permissions page are manual steps on the website.
+Status: release candidate ready. Public repository, release v0.1.0 and pack page are live; uploading to Modrinth and filling its permissions page are manual steps on the website.
 
 ## Live links
 
@@ -86,7 +86,7 @@ Run `python3 -I build-mrpack.py 0.1.1` (or another version) to rebuild. `build-m
 - New world with the default preset: Ex Deorum Void World; one dirt block at y=64 with an oak tree; player spawns on the canopy with a torch and full wooden watering can.
 - Global Packs loads `high_and_dry` automatically; 7502 recipes load with no recipe errors; key custom recipe ids accepted by `/recipe give`.
 - Patchouli opens the High and Dry guide (landing page, category, entries and crafting pages rendered); VeinMiner reports 2 groups.
-- Not tested end to end: a full playthrough to Mekanism fission and AE2 autocrafting; automated sieve or compactor runs in a machine.
+- Pack page live at https://inabdito.eu/games/ambergris-skyblock/ after GitHub Actions run 50494059558 (attempt 2); HTML, CSS, JS, fonts, icon, og image and both sprites return 200. Not tested end to end: a full playthrough to Mekanism fission and AE2 autocrafting; automated sieve or compactor runs in a machine.
 
 ## Known issue
 
