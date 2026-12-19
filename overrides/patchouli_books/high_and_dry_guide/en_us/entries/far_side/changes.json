@@ -12,7 +12,7 @@
     {
       "type": "patchouli:text",
       "title": "Small print",
-      "text": "VeinMiner keeps its Ores and Logs groups and drops the Stone group, so holding Left Alt (Left Option on a Mac) on a stone platform will not take the floor with it. Ores and logs still chain up to 64 blocks.\n\nThe overworld is empty of structures, so AE2 meteorites do not generate and there are no villages to raid. The Nether and the End are void as well. The usual Ex Deorum recipes carry the resource chains: pebbles to cobblestone, hammer to gravel, sand and dust, barrel mixing for clay, obsidian, stone, witch water and end stone.\n\nNo questbook. This is the questbook, if you like reading. The first chapter is enough to get to machines; the rest is yours."
+      "text": "VeinMiner keeps its Ores and Logs groups and drops the Stone group, so holding Left Alt (Left Option on a Mac) on a stone platform will not take the floor with it. Ores and logs still chain up to 64 blocks. Leaves Be Gone is left out: leaves stay until you break them, so saplings and silkworms are not lost.\n\nThe overworld is empty of structures, so AE2 meteorites do not generate and there are no villages to raid. The Nether and the End are void as well. The usual Ex Deorum recipes carry the resource chains: pebbles to cobblestone, hammer to gravel, sand and dust, barrel mixing for clay, obsidian, stone, witch water and end stone.\n\nNo questbook. This is the questbook, if you like reading. The first chapter is enough to get to machines; the rest is yours."
     },
     {
       "type": "patchouli:crafting",

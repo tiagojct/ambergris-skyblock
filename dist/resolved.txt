@@ -32,7 +32,6 @@ jei	19.76.1.484	release	2026-11-29	listed
 just-enough-resources-jer	1.6.0.57	release	2026-10-24	listed
 kotlin-for-forge	5.13.0	release	2026-11-16	needed by inventory-profiles-next
 kotlin-lang-forge	2.20.2-k2.5.0-3.0+neoforge	release	2026-12-08	needed by veinminer
-leaves-be-gone	v21.1.1-1.21.1-NeoForge	release	2026-05-04	listed
 libipn	neoforge-1.21.1-6.6.3	release	2026-03-25	needed by inventory-profiles-next
 lithium	mc1.21.1-0.15.4-neoforge	release	2026-06-27	listed
 mekanism	10.7.19.85	release	2026-04-10	listed
@@ -50,7 +49,7 @@ patchouli	1.21.1-93-neoforge	release	2026-03-08	listed
 polymorph	1.2.0+1.21.1	beta	2026-09-10	listed
 powah	6.2.10-neoforge	release	2026-04-29	listed
 prickle	21.1.11	release	2025-09-04	needed by enchantment-descriptions
-puzzles-lib	21.1.66	release	2026-10-26	needed by leaves-be-gone
+puzzles-lib	21.1.66	release	2026-10-26	needed by easy-anvils
 reeses-sodium-options	mc1.21.1-2.2.9+neoforge	release	2026-12-09	listed
 rightclickharvest	4.7.2+1.21.1	release	2026-11-22	listed
 searchables	1.0.2	release	2024-10-21	listed

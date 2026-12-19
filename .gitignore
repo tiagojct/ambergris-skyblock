@@ -7,7 +7,8 @@ backup/
 plan.md
 tutorial.md
 
-# Old builds; the current release is dist/ambergris-skyblock-0.1.0.mrpack
+# Old builds; the current release is dist/ambergris-skyblock-0.1.1.mrpack
 dist/*
 !dist/ambergris-skyblock-0.1.0.mrpack
+!dist/ambergris-skyblock-0.1.1.mrpack
 !dist/resolved.txt

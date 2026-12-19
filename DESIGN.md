@@ -57,6 +57,6 @@ Bricolage Grotesque variable font (SIL OFL 1.1, `design/fonts/OFL.txt`).
 ## Copy rules
 
 - Warm and lightly funny, like a friend talking after the kids are asleep. Adult, never bro-ish.
-- Specific over superlative: 76 mods, 8 GB, M1 MacBook Pro, 4 GB heap, one dirt block, 64 blocks.
+- Specific over superlative: 75 mods, 8 GB, M1 MacBook Pro, 4 GB heap, one dirt block, 64 blocks.
 - No fake testimonials, download counts or benchmarks.
 - Avoid AI tells listed in Tiago's prose rules: no "not X, it's Y", no magic adverbs, no signposted conclusions, no emoji.

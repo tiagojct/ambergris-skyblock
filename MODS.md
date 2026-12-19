@@ -1,8 +1,8 @@
 # Ambergris: High and Dry mod list and credits
 
-Versions are those in Ambergris: High and Dry 0.1.0 (Minecraft 1.21.1, NeoForge 21.1.268), resolved from Modrinth on 2026-12-19. Mods downloaded from Modrinth keep their own licenses. The four bundled Direwolf20 mods are included under the MIT license in `overrides/mods/`.
+Versions are those in Ambergris: High and Dry 0.1.1 (Minecraft 1.21.1, NeoForge 21.1.268), resolved from Modrinth on 2026-12-19. Mods downloaded from Modrinth keep their own licenses. The four bundled Direwolf20 mods are included under the MIT license in `overrides/mods/`.
 
-## Modrinth mods (72)
+## Modrinth mods (71)
 
 | Mod | Version | Author(s) | License | Link |
 |---|---|---|---|---|
@@ -40,7 +40,6 @@ Versions are those in Ambergris: High and Dry 0.1.0 (Minecraft 1.21.1, NeoForge 
 | Just Enough Resources (JER) | 1.6.0.57 | way2muchnoise | LicenseRef-Dont-Be-a-Jerk | https://modrinth.com/project/just-enough-resources-jer |
 | Kotlin for Forge | 5.13.0 | thedarkcolour | LGPL-2.1-only | https://modrinth.com/project/kotlin-for-forge |
 | KotlinLangForge | 2.20.2-k2.5.0-3.0+neoforge | btwonion | GPL-3.0-only | https://modrinth.com/project/kotlin-lang-forge |
-| Leaves Be Gone | v21.1.1-1.21.1-NeoForge | LunaPixelStudios, SHXRKIE, Fuzs | MPL-2.0 | https://modrinth.com/project/leaves-be-gone |
 | libIPN | neoforge-1.21.1-6.6.3 | blackd | AGPL-3.0-or-later | https://modrinth.com/project/libipn |
 | Lithium | mc1.21.1-0.15.4-neoforge | jellysquid3, 2No2Name | LGPL-3.0-only | https://modrinth.com/project/lithium |
 | Mekanism | 10.7.19.85 | Mekanism team | MIT | https://modrinth.com/project/mekanism |

@@ -255,7 +255,7 @@ def draw_text_block(img):
     draw.text((x, 460), "The machines are up here.", font=tag_font, fill=AMBER, anchor="lt")
 
     meta_font = font(20, weight=500, opsz=24, width=92)
-    meta = "76 MODS   /   MINECRAFT 1.21.1   /   NEOFORGE   /   8 GB"
+    meta = "75 MODS   /   MINECRAFT 1.21.1   /   NEOFORGE   /   8 GB"
     tracked_text(draw, x, 534, meta, meta_font, MINT, tracking=1.2)
 
 

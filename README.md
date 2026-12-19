@@ -2,7 +2,7 @@
 
 The sea is down there. The machines are up here.
 
-Ambergris: High and Dry is the skyblock sibling of Ambergris for Minecraft 1.21.1 on NeoForge. You spawn on the canopy of one oak tree growing on a single block of dirt, and the game hands you a torch and a full wooden watering can. Ex Deorum supplies the sieve, the crook, the barrel and the crucible. Mekanism, Applied Energistics 2, Powah and the rest of the Ambergris bench are still here, waiting for the ore chunks you sift out of gravel. 76 mods, no shaders, no 300-mod reading list, and one small Patchouli field guide you can craft from paper and a stick.
+Ambergris: High and Dry is the skyblock sibling of Ambergris for Minecraft 1.21.1 on NeoForge. You spawn on the canopy of one oak tree growing on a single block of dirt, and the game hands you a torch and a full wooden watering can. Ex Deorum supplies the sieve, the crook, the barrel and the crucible. Mekanism, Applied Energistics 2, Powah and the rest of the Ambergris bench are still here, waiting for the ore chunks you sift out of gravel. 75 mods, no shaders, no 300-mod reading list, and one small Patchouli field guide you can craft from paper and a stick.
 
 It is built and tested on an Apple M1 MacBook Pro with 8 GB of memory and a 4 GB game heap. The original Ambergris pack is separate and unchanged.
 
@@ -16,7 +16,7 @@ When you want a hint, open High and Dry, the included guide book. It has the fir
 
 ## Why this pack
 
-- 76 mods, not 300. Enough tech to fill an evening, small enough to understand without a wiki tab open. A wiki tab is allowed, though.
+- 75 mods, not 300. Enough tech to fill an evening, small enough to understand without a wiki tab open. A wiki tab is allowed, though.
 - Kind to a modest machine. The same base as Ambergris: tested on an M1 MacBook Pro with 8 GB and a 4 GB heap. No shaders, and Sodium Dynamic Lights runs in slow mode.
 - Skyblock without the busywork. The void world preset is the default. VeinMiner keeps Ores and Logs and drops the Stone group, so holding it on a stone platform will not take the floor with it. Left Alt (Left Option on a Mac) is the vein-mine key.
 - Ores without a mine. Ex Deorum sifting covers iron, copper, gold, coal and the rest. High and Dry adds boosted chances for osmium, uranium, fluorite, certus quartz and sky dust, custom recipes for the AE2 sky stone blocks and inscriber presses, and a few other shortcuts so progression does not stall in the void.
@@ -25,8 +25,8 @@ When you want a hint, open High and Dry, the included guide book. It has the fir
 
 ## Install
 
-- Modrinth App: search for Ambergris: High and Dry and install version 0.1.0 once the listing is live.
-- Prism Launcher 12: Add Instance > Import, then select `ambergris-skyblock-0.1.0.mrpack` from the Releases page or `dist/`.
+- Modrinth App: search for Ambergris: High and Dry and install version 0.1.1 once the listing is live.
+- Prism Launcher 12: Add Instance > Import, then select `ambergris-skyblock-0.1.1.mrpack` from the Releases page or `dist/`.
 - Minecraft 1.21.1, NeoForge 21.1.268, Java 21. Allocate 4 GB. Singleplayer or LAN.
 - Make a new world and accept the default world type: it is Ex Deorum's Void World. You arrive on the canopy of the starting oak tree with a torch and a full wooden watering can.
 - Known issue: do not use Prism Launcher's join-world-on-launch option (or `--world`) with this pack. Inventory Profiles Next 2.2.5 crashes on that quick-play path. Launch to the title screen and pick the world there.
@@ -83,6 +83,7 @@ In menus, JEI uses R (recipe), U (uses), A (bookmark) and Ctrl + F (search). The
   - Inscriber presses: one iron block plus certus quartz crystal (silicon), gold ingot (logic), redstone (calculation) or diamond (engineering).
   - Flux Compactor: four osmium ore chunks into one osmium ore, and four uranium ore chunks into one uranium ore (the usual Ex Deorum two by two crafting recipes still work too).
 - VeinMiner has two groups: Ores and Logs. The Stone group is removed.
+- Leaves Be Gone is left out of High and Dry. Leaves stay until you break them, so a fast tree harvest does not cost you the saplings and silkworms you need.
 
 ## A few settings worth knowing
 
@@ -104,7 +105,7 @@ Storage, inventory and interface: Sophisticated Storage, Sophisticated Backpacks
 
 Maps and travel: Xaero's Minimap, Xaero's World Map, Waystones, NetherPortalFix.
 
-Building, mining and farming: VeinMiner, VeinMiner Hotkey, Right Click Harvest, Leaves Be Gone, Clumps, Easy Anvils, Easy Magic, Torchmaster, Carry On, Comforts.
+Building, mining and farming: VeinMiner, VeinMiner Hotkey, Right Click Harvest, Clumps, Easy Anvils, Easy Magic, Torchmaster, Carry On, Comforts.
 
 Cosmetic: Model Gap Fix, 3D Skin Layers, BetterF3, Sodium Dynamic Lights.
 

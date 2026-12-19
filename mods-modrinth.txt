@@ -37,8 +37,7 @@ xaeros-world-map
 waystones
 # Libraries for CurseForge mods
 architectury-api
-# Leaf decay and small QoL
-leaves-be-gone
+# Small QoL
 clumps
 shulkerboxtooltip
 jade-addons-forge
